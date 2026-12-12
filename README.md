@@ -1,6 +1,6 @@
-# Sustainable Scheduling of Multi-Project Transformer Repair Operations
+# Sustainable Scheduling of Multi-Project Transformer Repair Operations: A Bi-Level Optimization and Genetic Algorithm Framework with Workforce and Energy Assessments
 
-Python source code and reproducibility materials for the research study **Sustainable Scheduling of Multi-Project Transformer Repair Operations**.
+Python source code and reproducibility materials for the research study **Sustainable Scheduling of Multi-Project Transformer Repair Operations: A Bi-Level Optimization and Genetic Algorithm Framework with Workforce and Energy Assessments**.
 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaihan1359/Sustainable-Scheduling-of-Multi-Project-Transformer-Repair-Operations/blob/main/main_experiment.ipynb)
