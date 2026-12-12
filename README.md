@@ -78,7 +78,7 @@ All necessary input datasets and the computational implementation are provided i
 
 If you use this code in your research, please cite the associated research paper.
 
-**Paper title:** Sustainable Scheduling of Multi-Project Transformer Repair Operations.
+**Paper title:** Sustainable Scheduling of Multi-Project Transformer Repair Operations: A Bi-Level Optimization and Genetic Algorithm Framework with Workforce and Energy Assessments
 
 Bibliographic information will be added after publication.
 
