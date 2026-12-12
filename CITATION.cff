@@ -1,0 +1,17 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article."
+title: "Sustainable Scheduling of Multi-Project Transformer Repair Operations: A Bi-Level Optimization and Genetic Algorithm Framework with Workforce and Energy Assessments"
+type: software
+
+authors:
+  - family-names: Javanmardana
+    given-names: Ahvan
+  - family-names: Golpîrab
+    given-names: Hêriş
+  - family-names: Khamforoosh
+    given-names: Keyhan
+
+repository-code: "https://github.com/kaihan1359/Sustainable-Scheduling-of-Multi-Project-Transformer-Repair-Operations"
+
+license: MIT
