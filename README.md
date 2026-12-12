@@ -2,7 +2,9 @@
 
 Python source code and reproducibility materials for the research study **Sustainable Scheduling of Multi-Project Transformer Repair Operations**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaihan1359/Sustainable-Scheduling-of-Multi-Project-Transformer-Repair-Operations/blob/main/New%201405.09.01%20.ipynb)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaihan1359/Sustainable-Scheduling-of-Multi-Project-Transformer-Repair-Operations/blob/main/main_experiment.ipynb)
+
 ## Overview
 
 This repository provides the computational implementation of a scheduling model for coordinating multiple transformer repair projects.
