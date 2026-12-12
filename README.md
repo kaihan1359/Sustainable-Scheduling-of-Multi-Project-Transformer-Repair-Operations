@@ -20,7 +20,7 @@ Sustainable-Scheduling-of-Multi-Project-Transformer-Repair-Operations/
 │
 ├── README.md
 ├── requirements.txt
-├── main_experment.ipynb
+├── main_experiment.ipynb
 │
 └── data/
     ├── Needs.xlsx
